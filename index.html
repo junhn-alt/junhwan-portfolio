@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>최준환 (CHOI JUNHWAN) — Sports PR Portfolio</title>
+  <meta
+    name="description"
+    content="한심하게 살지 말자. 명지대학교 스포츠산업경영학과 최준환의 PR 포트폴리오."
+  />
+
+  <!-- Fonts: Outfit (Modern Sporty Display/Labels) & Pretendard Variable (Clean Korean Editorial) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="최준환 포트폴리오 홈으로">
+        <span class="brand-mark">JUNHWAN<span class="brand-dot">.</span></span>
+        <span class="brand-sub">SPORTS PR MAGAZINE</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="주요 메뉴">
+        <a href="#profile">PROFILE</a>
+        <a href="#field-daily">FIELD &amp; DAILY</a>
+        <a href="#competency">COMPETENCY</a>
+        <a href="#vision">VISION</a>
+        <a href="#notes">NOTES</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn-pill-trigger"
+          id="headerSheetBtn"
+          aria-label="3각도 캐릭터 시트 열기"
+        >
+          <span class="pill-dot" aria-hidden="true"></span>
+          <span class="pill-label">ID-00 SHEET</span>
+        </button>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="메뉴 열기"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 01. HERO SECTION (2-Column Split Layout) -->
+    <section class="hero">
+      <div class="container hero-split">
+        <div class="hero-content">
+          <div class="hero-meta mono reveal">
+            <span class="status-dot"></span>
+            <span>SEOUL &amp; GYEONGGI · SPORTS FIELD × MANAGEMENT</span>
+          </div>
+
+          <h1 class="hero-title serif reveal">
+            <span class="hero-en">CHOI JUNHWAN</span>
+            <span class="hero-korean">최준환</span>
+          </h1>
+
+          <p class="hero-tagline reveal">
+            2003년생(24세/만 23세) · 182cm · 명지대 스포츠산업경영학과 × 상우고 야구부 코치
+          </p>
+
+          <blockquote class="hero-quote reveal">
+            <span class="quote-text serif">“한심하게 살지 말자”</span>
+            <cite class="mono">오늘의 몫을 가볍게 넘기지 않기 위한 기준</cite>
+          </blockquote>
+
+          <div class="hero-cta reveal">
+            <a href="#competency" class="btn btn-primary">
+              <span>역량 · 자격 아카이브</span>
+              <span class="btn-icon" aria-hidden="true">↗</span>
+            </a>
+            <a href="#profile" class="btn btn-ghost">인물 프로필 보기</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-photo-frame">
+            <img
+              src="assets/images/hero.png"
+              alt="저녁 노을이 지는 야구장 그라운드에 서 있는 최준환"
+              class="hero-img"
+            />
+            <div class="hero-photo-badge mono">
+              <span class="badge-tag">ISSUE 2026</span>
+              <span class="badge-caption">BASEBALL DIAMOND AT DUSK · 182CM / 80KG</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. PROFILE & IDENTITY SECTION (Bento Grid Layout) -->
+    <section class="section section-light" id="profile">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index mono">01 / IDENTITY &amp; PROFILE</span>
+          <h2 class="section-title serif">
+            땀의 온도를 기억하는 눈으로,<br />스포츠의 다음 장면을 설계하다
+          </h2>
+        </div>
+
+        <div class="bento-layout">
+          <!-- Bento Left: Portrait Card + 3-Angle Character Sheet Trigger -->
+          <div class="bento-card bento-portrait reveal">
+            <figure class="portrait-figure">
+              <div class="portrait-top mono">
+                <span>PORTRAIT // 01A</span>
+                <span>CAMPUS LOUNGE</span>
+              </div>
+              <div class="portrait-img-wrap">
+                <img
+                  src="assets/images/profile.png"
+                  alt="캠퍼스 라운지 창가에서 니트 차림으로 앉아 있는 최준환의 프로필 사진"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption class="portrait-meta mono">
+                <span>ISTP</span>
+                <span>CASUAL STYLE</span>
+                <span>2003</span>
+              </figcaption>
+            </figure>
+
+            <button type="button" class="btn-sheet-trigger mono" id="openIdentitySheet">
+              <span>[ID-00] 3각도 캐릭터 시트 보기</span>
+              <span class="trigger-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+
+          <!-- Bento Right Top: Narrative Intro Card -->
+          <div class="bento-card bento-intro reveal">
+            <span class="bento-kicker mono">EDITORIAL BIO</span>
+            <p class="lead-copy">
+              말수가 많은 편은 아니다. 대신 그라운드에 서면 공이 닿는 자리, 선수의 어깨 각도,
+              훈련의 빈틈이 먼저 눈에 들어온다. 낮에는 캠퍼스에서 스포츠가 움직이는 구조를 배우고,
+              오후에는 덕아웃과 내야를 오가며 선수들과 호흡한다. 요란한 다짐보다 묵묵히 몸을
+              움직여 결과를 만들어 온 사람, 최준환의 기록이다.
+            </p>
+          </div>
+
+          <!-- Bento Right Middle: Bento Fact Tiles -->
+          <div class="bento-card bento-facts reveal">
+            <div class="fact-sheet-header mono">
+              <span>PROFILE FACT BENTO</span>
+              <span>UPDATED 2026.12</span>
+            </div>
+            <dl class="fact-bento-grid">
+              <div class="fact-tile">
+                <dt class="mono">NAME &amp; BIRTH</dt>
+                <dd>최준환 · 2003년생 (24세 / 만 23세)</dd>
+              </div>
+              <div class="fact-tile">
+                <dt class="mono">PHYSICAL</dt>
+                <dd>182cm · 80kg · 285mm · A형</dd>
+              </div>
+              <div class="fact-tile">
+                <dt class="mono">EDUCATION</dt>
+                <dd>명지대학교 스포츠산업경영학과 (3학년 재학)</dd>
+              </div>
+              <div class="fact-tile fact-tile-accent">
+                <dt class="mono">COACHING</dt>
+                <dd>상우고등학교 야구부 코치</dd>
+              </div>
+              <div class="fact-tile">
+                <dt class="mono">MILITARY</dt>
+                <dd>육군 제60보병사단 경비소대 병장 만기전역</dd>
+              </div>
+              <div class="fact-tile">
+                <dt class="mono">MBTI &amp; STYLE</dt>
+                <dd>ISTP · 평소 캐주얼 스타일</dd>
+              </div>
+              <div class="fact-tile fact-tile-wide">
+                <dt class="mono">CERTIFICATIONS</dt>
+                <dd>생활체육스포츠지도사 2급(보디빌딩) · KACEP 운동사 · 컴퓨터활용능력 2급</dd>
+              </div>
+              <div class="fact-tile fact-tile-wide fact-tile-navy">
+                <dt class="mono">HOBBY &amp; MOTTO</dt>
+                <dd>골프 · “한심하게 살지 말자”</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Bento Bottom Full: Story Tabs Card -->
+          <div class="bento-card bento-stories reveal">
+            <div class="bio-tabs">
+              <div class="tabs-header">
+                <span class="bento-kicker mono">CHAPTERS // STORY ARCHIVE</span>
+                <div class="tab-buttons mono" role="tablist" aria-label="최준환 스토리 아카이브">
+                  <button
+                    type="button"
+                    class="tab-btn is-active"
+                    role="tab"
+                    aria-selected="true"
+                    aria-controls="tab-origin"
+                    data-tab="origin"
+                  >
+                    시작점
+                  </button>
+                  <button
+                    type="button"
+                    class="tab-btn"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="tab-military"
+                    data-tab="military"
+                  >
+                    60사단 시절
+                  </button>
+                  <button
+                    type="button"
+                    class="tab-btn"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="tab-coaching"
+                    data-tab="coaching"
+                  >
+                    덕아웃의 땀
+                  </button>
+                  <button
+                    type="button"
+                    class="tab-btn"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="tab-attitude"
+                    data-tab="attitude"
+                  >
+                    성격과 루틴
+                  </button>
+                </div>
+              </div>
+
+              <div class="tab-panels">
+                <div class="tab-panel is-active" id="tab-origin" role="tabpanel">
+                  <h3 class="serif">좋아하는 세계를 오래 남기기로 한 선택</h3>
+                  <p>
+                    운동이 주는 직관적인 쾌감만큼이나, 경기가 만들어지는 뒤편의 구조가 궁금했다.
+                    선수의 컨디션이 어떻게 관리되고 팀이 어떤 흐름으로 돌아가는지 알고 싶어
+                    경영과 산업의 언어를 배우기 시작했다. 몸으로 배운 감각 위에 설명할 수 있는
+                    근거를 얹고 싶었던 것이 출발점이었다.
+                  </p>
+                </div>
+                <div class="tab-panel" id="tab-military" role="tabpanel">
+                  <h3 class="serif">새벽 초소에서 단단해진 생활의 밀도</h3>
+                  <p>
+                    경비소대 근무는 정해진 시간, 정해진 자리에서 빈틈을 허용하지 않는 일이었다.
+                    날씨나 기분에 흔들리지 않고 내 몫의 근무를 마치는 하루하루가 쌓이면서,
+                    불필요한 핑계가 사라졌다. 전역할 무렵엔 어떤 환경에서도 스스로의 페이스를
+                    유지하는 법이 몸에 배어 있었다.
+                  </p>
+                </div>
+                <div class="tab-panel" id="tab-coaching" role="tabpanel">
+                  <h3 class="serif">누군가의 폼을 바꾼다는 책임감</h3>
+                  <p>
+                    처음 고교 선수들 앞에 섰을 때는 가르친다는 말보다 함께 땀을 흘린다는 표현이
+                    더 가까웠다. 공 하나를 던지고 받는 작은 동작에도 선수의 컨디션과 고민이
+                    그대로 묻어난다. 지시하기 전에 먼저 움직이고, 잘 풀리지 않는 날일수록
+                    선수 곁에 더 오래 서 있으려 한다.
+                  </p>
+                </div>
+                <div class="tab-panel" id="tab-attitude" role="tabpanel">
+                  <h3 class="serif">과장 없이, 손에 잡히는 해결책부터</h3>
+                  <p>
+                    거창한 말로 분위기를 띄우기보다 지금 당장 고칠 수 있는 한 가지를 찾는다.
+                    원인이 보이면 바로 테스트해 보고, 기록해 둔 수치를 보며 다음 날 다시 맞춘다.
+                    조용하지만 한 번 정한 기준은 쉽게 무너뜨리지 않는 편이다.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. FIELD & DAILY SECTION (Zig-zag Horizontal Cards) -->
+    <section class="section section-tinted" id="field-daily">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <span class="section-index mono">02 / FIELD &amp; DAILY</span>
+            <h2 class="section-title serif">야구장의 먼지와 연습장의 노을 사이</h2>
+          </div>
+          <p class="section-desc">
+            모자를 눌러쓰고 흙을 밟는 오전의 장면과,<br />
+            장갑을 끼고 자신의 호흡에 귀 기울이는 해 질 녘의 장면.
+          </p>
+        </div>
+
+        <div class="zigzag-stack">
+          <!-- ZIG-ZAG ROW 1: IMAGE LEFT / TEXT RIGHT -->
+          <article class="zigzag-card reveal">
+            <div class="zigzag-media">
+              <img
+                src="assets/images/coaching.png"
+                alt="야구부 선수들을 향해 손짓하며 훈련을 지휘하고 있는 최준환 코치"
+                loading="lazy"
+              />
+              <span class="zigzag-badge zigzag-badge-clay mono">FIELD · 09:30 AM</span>
+            </div>
+            <div class="zigzag-body">
+              <div class="zigzag-kicker mono">BASEBALL DIAMOND // INNING PRACTICE</div>
+              <h3 class="serif">스톱워치와 펑고 배트, 소리로 읽는 그라운드</h3>
+              <p>
+                글러브에 공이 꽂히는 소리, 베이스를 도는 스파이크 소리 사이로 짧은 지시가 오간다.
+                목에 건 스톱워치로 주루 템포를 재고, 내야수들의 첫 발 스타트를 짚어내며
+                그라운드의 공기를 바짝 끌어올린다.
+              </p>
+              <ul class="zigzag-tags mono">
+                <li>#펑고 배트</li>
+                <li>#수비 포메이션</li>
+                <li>#짧은 피드백</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- ZIG-ZAG ROW 2: TEXT LEFT / IMAGE RIGHT -->
+          <article class="zigzag-card zigzag-card-reverse reveal">
+            <div class="zigzag-media">
+              <img
+                src="assets/images/golf.png"
+                alt="노을이 내리는 야외 골프 연습장에서 드라이버를 쥐고 먼 곳을 바라보는 최준환"
+                loading="lazy"
+              />
+              <span class="zigzag-badge zigzag-badge-navy mono">DAILY · 17:40 PM</span>
+            </div>
+            <div class="zigzag-body">
+              <div class="zigzag-kicker mono">DRIVING RANGE // OFF-DUTY CASUAL</div>
+              <h3 class="serif">노을을 등지고 맞추는 나만의 스윙 궤도</h3>
+              <p>
+                훈련복을 벗고 네이비 폴로셔츠와 치노 팬츠 차림으로 연습장 매트에 선다.
+                상대 없이 홀로 공을 마주하는 시간. 힘을 빼고 리듬을 되찾는 스윙 몇 번이면
+                복잡했던 머릿속이 금세 정돈된다.
+              </p>
+              <ul class="zigzag-tags mono">
+                <li>#해 질 녘 타석</li>
+                <li>#네이비 폴로 &amp; 치노</li>
+                <li>#리듬 리셋</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. COMPETENCY & CREDENTIALS SECTION -->
+    <section class="section section-light" id="competency">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <span class="section-index mono">03 / COMPETENCY &amp; CREDENTIALS</span>
+            <h2 class="section-title serif">역량 카드 &amp; 이력 인덱스</h2>
+          </div>
+          <p class="section-desc">
+            카드를 클릭하면 각 자격과 전공이 현장에서 어떤 역할을 하는지<br />
+            세부 체크리스트와 적용 사례로 확인할 수 있습니다.
+          </p>
+        </div>
+
+        <!-- 3 Role-Focused Competency Cards -->
+        <div class="comp-grid">
+          <!-- Card 1 -->
+          <article
+            class="comp-card reveal"
+            data-comp="bodybuilding"
+            tabindex="0"
+            role="button"
+            aria-label="생활체육스포츠지도사 2급 보디빌딩 역할 상세 보기"
+          >
+            <div class="comp-card-top mono">
+              <span class="comp-code">ROLE // 01</span>
+              <span class="comp-badge">STRENGTH</span>
+            </div>
+            <div class="comp-body">
+              <span class="mono comp-category">생활체육스포츠지도사 2급 · 보디빌딩</span>
+              <h3 class="serif">몸의 기반을 세우는<br />근력·자세 설계자</h3>
+              <p>
+                무작정 무거운 중량을 들게 하지 않는다. 관절 가동범위와 기초 근력의 균형을 맞춰
+                지치지 않는 체력을 만드는 역할.
+              </p>
+            </div>
+            <div class="comp-card-footer mono">
+              <span>세부 역할 4가지 보기</span>
+              <span class="comp-arrow" aria-hidden="true">DETAIL ↗</span>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article
+            class="comp-card reveal"
+            data-comp="kacep"
+            tabindex="0"
+            role="button"
+            aria-label="KACEP 운동사 역할 상세 보기"
+          >
+            <div class="comp-card-top mono">
+              <span class="comp-code">ROLE // 02</span>
+              <span class="comp-badge">CONDITIONING</span>
+            </div>
+            <div class="comp-body">
+              <span class="mono comp-category">KACEP 운동사 · 대한운동사협회</span>
+              <h3 class="serif">부상을 먼저 막아내는<br />컨디션 감별사</h3>
+              <p>
+                통증이 커지기 전에 움직임의 이상 신호를 읽는다. 측정 수치에 따라 워밍업과
+                회복 강도를 조율하는 역할.
+              </p>
+            </div>
+            <div class="comp-card-footer mono">
+              <span>세부 역할 4가지 보기</span>
+              <span class="comp-arrow" aria-hidden="true">DETAIL ↗</span>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article
+            class="comp-card reveal"
+            data-comp="management"
+            tabindex="0"
+            role="button"
+            aria-label="컴퓨터활용능력 2급과 스포츠산업경영 역할 상세 보기"
+          >
+            <div class="comp-card-top mono">
+              <span class="comp-code">ROLE // 03</span>
+              <span class="comp-badge">OPERATIONS</span>
+            </div>
+            <div class="comp-body">
+              <span class="mono comp-category">컴퓨터활용능력 2급 · 스포츠산업경영</span>
+              <h3 class="serif">감각을 기록으로 남기는<br />데이터·운영 실무자</h3>
+              <p>
+                현장에서 얻은 인상을 휘발시키지 않는다. 훈련 기록을 표로 구조화하고
+                팀 일정과 운영 흐름을 정리하는 역할.
+              </p>
+            </div>
+            <div class="comp-card-footer mono">
+              <span>세부 역할 4가지 보기</span>
+              <span class="comp-arrow" aria-hidden="true">DETAIL ↗</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Clean Career & License Index -->
+        <div class="archive-table-wrap reveal">
+          <div class="archive-table-head mono">
+            <span>CAREER &amp; CREDENTIAL LOG</span>
+            <span>6 VERIFIED ITEMS</span>
+          </div>
+          <div class="archive-list">
+            <div class="archive-row">
+              <span class="mono archive-year">ACADEMIC</span>
+              <span class="archive-title serif">명지대학교 스포츠산업경영학과</span>
+              <span class="mono archive-format">3학년 재학</span>
+              <span class="archive-note">스포츠 마케팅 · 구단 운영 · 산업 구조 학습</span>
+            </div>
+            <div class="archive-row">
+              <span class="mono archive-year">COACHING</span>
+              <span class="archive-title serif">상우고등학교 야구부</span>
+              <span class="mono archive-format">코치</span>
+              <span class="archive-note">수비·주루 훈련 지도 및 선수 컨디션 관리</span>
+            </div>
+            <div class="archive-row">
+              <span class="mono archive-year">MILITARY</span>
+              <span class="archive-title serif">육군 제60보병사단 경비소대</span>
+              <span class="mono archive-format">병장 만기전역</span>
+              <span class="archive-note">경계·방호 임무 완수 및 분대 협업 수행</span>
+            </div>
+            <div class="archive-row">
+              <span class="mono archive-year">LICENSE 01</span>
+              <span class="archive-title serif">생활체육스포츠지도사 2급</span>
+              <span class="mono archive-format">보디빌딩</span>
+              <span class="archive-note">웨이트 트레이닝 지도 및 근력 프로그램 구성</span>
+            </div>
+            <div class="archive-row">
+              <span class="mono archive-year">LICENSE 02</span>
+              <span class="archive-title serif">KACEP 운동사</span>
+              <span class="mono archive-format">운동처방</span>
+              <span class="archive-note">신체 기능 평가 및 상해 예방 루틴 설계</span>
+            </div>
+            <div class="archive-row">
+              <span class="mono archive-year">LICENSE 03</span>
+              <span class="archive-title serif">컴퓨터활용능력 2급</span>
+              <span class="mono archive-format">OA · 데이터</span>
+              <span class="archive-note">스프레드시트 기반 훈련 데이터 정리 및 문서화</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. VISION & COACHING ATTITUDE SECTION (Navy Feature Block + Principles) -->
+    <section class="section section-tinted" id="vision">
+      <div class="container">
+        <div class="vision-feature reveal">
+          <div class="vision-copy">
+            <span class="section-index section-index-light mono">04 / VISION &amp; ATTITUDE</span>
+            <h2 class="serif">“선수의 하루를 가볍게 여기지 않는 지도자”</h2>
+            <p>
+              좋은 코치는 화려한 말로 선수를 흔들지 않는다. 묵묵히 기준을 세우고,
+              선수가 스스로 성장의 감각을 확인하도록 끝까지 옆을 지키는 방향을 지향한다.
+            </p>
+          </div>
+          <div class="vision-media">
+            <img
+              src="assets/images/coaching.png"
+              alt="그라운드에서 선수들을 바라보며 코칭하고 있는 최준환"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="live-highlights reveal">
+          <div class="highlight-card">
+            <span class="mono highlight-num">PRINCIPLE 01</span>
+            <h3 class="serif">설명할 수 있는 훈련</h3>
+            <p>
+              “원래 다 이렇게 한다”는 말 대신 왜 이 동작이 필요한지 납득할 수 있는 근거로
+              선수와 소통한다.
+            </p>
+          </div>
+          <div class="highlight-card">
+            <span class="mono highlight-num">PRINCIPLE 02</span>
+            <h3 class="serif">부상 없는 꾸준함</h3>
+            <p>
+              단기 성적보다 선수가 오래 뛸 수 있는 몸을 만드는 일이 먼저다. 회복과 기본기를
+              가장 높은 우선순위에 둔다.
+            </p>
+          </div>
+          <div class="highlight-card">
+            <span class="mono highlight-num">PRINCIPLE 03</span>
+            <h3 class="serif">현장과 산업의 가교</h3>
+            <p>
+              그라운드의 경험에 멈추지 않고, 팀과 선수가 더 나은 환경에서 뛸 수 있는
+              시스템을 만드는 전문가로 나아간다.
+            </p>
+          </div>
+        </div>
+
+        <div class="schedule-box reveal">
+          <div class="schedule-head mono">
+            <span>COACHING &amp; CAREER DIRECTION</span>
+            <span>NEXT CHAPTER</span>
+          </div>
+          <ul class="schedule-list">
+            <li>
+              <span class="mono sch-date">NOW · ATTITUDE</span>
+              <span class="sch-event serif">훈련장의 작은 디테일과 선수의 컨디션 변화를 놓치지 않기</span>
+              <span class="mono sch-venue">ON THE FIELD</span>
+              <span class="mono sch-status open">DAILY FOCUS</span>
+            </li>
+            <li>
+              <span class="mono sch-date">MID · BRIDGE</span>
+              <span class="sch-event serif">피지컬 코칭과 데이터 기록을 결합한 팀 운영 모델 실험</span>
+              <span class="mono sch-venue">SYSTEM BUILD</span>
+              <span class="mono sch-status soon">BUILDING</span>
+            </li>
+            <li>
+              <span class="mono sch-date">GOAL · VISION</span>
+              <span class="sch-event serif">현장 감각과 경영 시야를 겸비한 스포츠 퍼포먼스 전문가</span>
+              <span class="mono sch-venue">SPORTS INDUSTRY</span>
+              <span class="mono sch-status done">TARGET</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. FIELD NOTES & MOTTO SECTION (4 Short TMI Notes + Motto) -->
+    <section class="section section-light" id="notes">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index mono">05 / FIELD NOTES &amp; MOTTO</span>
+          <h2 class="section-title serif">가까이서 보면 보이는 네 가지 메모</h2>
+        </div>
+
+        <div class="notes-grid">
+          <article class="note-card reveal">
+            <span class="note-num mono">TMI 01</span>
+            <h3 class="serif">신발장은 늘 285mm</h3>
+            <p>
+              훈련화부터 데일리 스니커즈까지 285mm. 발이 편해야 하루 움직임이 둔해지지 않는다는
+              생각에 신발 상태엔 유독 예민하다.
+            </p>
+          </article>
+
+          <article class="note-card reveal">
+            <span class="note-num mono">TMI 02</span>
+            <h3 class="serif">옷장은 네이비와 베이지</h3>
+            <p>
+              고민하는 시간을 줄이려고 평소 입는 캐주얼 옷 색감을 단순하게 맞췄다.
+              단정한 셔츠나 니트, 치노 팬츠가 가장 손이 자주 간다.
+            </p>
+          </article>
+
+          <article class="note-card reveal">
+            <span class="note-num mono">TMI 03</span>
+            <h3 class="serif">말보다 빠른 체크 리스트</h3>
+            <p>
+              ISTP답게 즉흥적인 듯 보여도, 막상 일을 시작할 땐 A형 특유의 꼼꼼함으로
+              메모장 체크리스트부터 적어야 마음이 놓인다.
+            </p>
+          </article>
+
+          <article class="note-card reveal">
+            <span class="note-num mono">TMI 04</span>
+            <h3 class="serif">연습장 볼 한 바구니의 여유</h3>
+            <p>
+              생각이 꼬이는 날엔 골프 연습장에 들른다. 잘 맞은 샷 하나보다 일관된 템포를
+              찾고 나면 기분이 말끔해진다.
+            </p>
+          </article>
+
+          <article class="note-card note-card-quote reveal">
+            <span class="note-num mono">LIFE MOTTO</span>
+            <blockquote class="serif">
+              “한심하게 살지 말자”
+            </blockquote>
+            <span class="mono note-sign">— CHOI JUNHWAN · 2003</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo serif">최준환 · CHOI JUNHWAN</div>
+        <p class="footer-sub">
+          Sports Field Coaching × Sports Industry Management<br />
+          Seoul &amp; Gyeonggi, South Korea
+        </p>
+      </div>
+
+      <div class="footer-links mono">
+        <div class="footer-col">
+          <span class="footer-col-title">INDEX</span>
+          <a href="#profile">01 / PROFILE</a>
+          <a href="#field-daily">02 / FIELD &amp; DAILY</a>
+          <a href="#competency">03 / COMPETENCY</a>
+          <a href="#vision">04 / VISION</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-title">ARCHIVE</span>
+          <a href="#notes">05 / FIELD NOTES</a>
+          <span>PR Portfolio Final Project</span>
+          <span>2026.12</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom mono">
+      <span>© 2026 CHOI JUNHWAN. SPORTS PR MAGAZINE.</span>
+      <a href="#top" class="back-to-top">TOP ↑</a>
+    </div>
+  </footer>
+
+  <!-- COMPETENCY DETAIL MODAL -->
+  <div
+    class="modal-backdrop"
+    id="competencyModal"
+    aria-hidden="true"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalCompTitle"
+  >
+    <div class="modal-dialog">
+      <button type="button" class="modal-close mono" id="closeCompModal" aria-label="닫기">
+        CLOSE [ESC]
+      </button>
+      <div class="modal-body">
+        <div class="modal-artwork">
+          <div class="modal-badge-panel">
+            <span class="mono modal-panel-code" id="modalCompCode"></span>
+            <h4 class="serif modal-panel-name" id="modalCompShortTitle"></h4>
+            <p class="mono modal-panel-issuer" id="modalCompIssuer"></p>
+          </div>
+          <img id="modalCompImg" src="" alt="" />
+          <div class="modal-nav-buttons">
+            <button type="button" class="btn btn-ghost btn-sm mono" id="modalPrevBtn">← PREV</button>
+            <button type="button" class="btn btn-primary btn-sm mono" id="modalNextBtn">NEXT →</button>
+          </div>
+        </div>
+
+        <div class="modal-content">
+          <span class="mono modal-type" id="modalCompType"></span>
+          <h3 class="serif modal-title" id="modalCompTitle"></h3>
+          <p class="modal-desc" id="modalCompDesc"></p>
+
+          <div class="modal-section">
+            <h4 class="mono">KEY ROLES IN PRACTICE</h4>
+            <ol class="tracklist" id="modalCapabilities"></ol>
+          </div>
+
+          <div class="modal-section">
+            <h4 class="mono">COACH'S NOTE</h4>
+            <blockquote class="modal-lyric serif" id="modalFieldNote"></blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3-ANGLE CHARACTER SHEET LIGHTBOX MODAL -->
+  <div
+    class="modal-backdrop"
+    id="identityModal"
+    aria-hidden="true"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="identityModalTitle"
+  >
+    <div class="modal-dialog modal-dialog-wide">
+      <button type="button" class="modal-close mono" id="closeIdentityModal" aria-label="닫기">
+        CLOSE [ESC]
+      </button>
+      <div class="identity-modal-inner">
+        <div class="identity-modal-head">
+          <span class="mono">CHARACTER VISUAL SHEET // [ID-00]</span>
+          <h3 class="serif" id="identityModalTitle">최준환 (CHOI JUNHWAN) 3각도 캐릭터 시트</h3>
+        </div>
+        <img
+          src="assets/images/character.png"
+          alt="최준환 정면, 반측면, 측면 3각도 캐릭터 시트"
+          class="identity-sheet-img"
+        />
+        <p class="mono identity-caption">
+          2003년생(24세/만 23세) · 182cm · 80kg · 285mm · A형 · ISTP · 평소 캐주얼 스타일 · 좌우명 “한심하게 살지 말자”
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
